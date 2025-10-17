@@ -219,7 +219,7 @@ const Receipt: React.FC<ReceiptProps> = ({ data, onGoBack }) => {
                   <th scope="col" className="px-6 py-3 text-right text-xs font-medium text-slate-500 dark:text-slate-500 uppercase tracking-wider">Amount</th>
                 </tr>
               </thead>
-              <tbody className="bg-white dark:bg-white divide-y divide-slate-200 dark:divide-slate-200">
+              <tbody className="bg-transparent dark:bg-transparent divide-y divide-transparent dark:divide-transparent">
                 <tr>
                   <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-slate-900">{`Tuition Fee - ${data.semester} Semester`}</td>
                   <td className="px-6 py-4 whitespace-nowrap text-right text-sm text-slate-600 dark:text-slate-600 font-mono">৳{semesterFeeAsNumber.toFixed(2)}</td>
