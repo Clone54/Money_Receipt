@@ -12,7 +12,7 @@ const Watermark: React.FC = () => {
       <img
         src={ruetLogoBase64}
         alt="RUET Watermark"
-        className="w-[400px] h-auto opacity-15"
+        className="w-[400px] h-auto opacity-12.5"
       />
     </div>
   );
