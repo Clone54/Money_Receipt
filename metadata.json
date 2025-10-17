@@ -1,0 +1,5 @@
+{
+  "name": "Student Fee Receipt Generator",
+  "description": "A web application that allows users to input student details and generate a visually appealing, printable money receipt for semester fees.",
+  "requestFramePermissions": []
+}
